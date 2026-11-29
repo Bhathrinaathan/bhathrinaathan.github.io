@@ -73,6 +73,8 @@
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
   const GH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.607.069-.607 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.337-2.22-.252-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836a9.59 9.59 0 012.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>';
+  const DEMO_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>';
+  const HF_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zM9 9.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3zm6 0a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM7.5 15.5a4.5 4.5 0 009 0h-9z"/></svg>';
 
   const isUrl = u => typeof u === 'string' && /^https?:\/\//.test(u);
 
@@ -88,10 +90,10 @@
     const clamp = opts.clamp !== false;
     const repo = isUrl(p.github) ? p.github : (isUrl(p.link) ? p.link : null);
     const demoBtn = isUrl(p.demo)
-      ? `<a href="${esc(p.demo)}" target="_blank" rel="noopener" class="btn-demo">▶ Live Demo</a>`
+      ? `<a href="${esc(p.demo)}" target="_blank" rel="noopener" class="btn-demo">${DEMO_ICON} Live Demo</a>`
       : '';
     const modelBtn = isUrl(p.model)
-      ? `<a href="${esc(p.model)}" target="_blank" rel="noopener" class="btn-model">🤗 Model</a>`
+      ? `<a href="${esc(p.model)}" target="_blank" rel="noopener" class="btn-model">${HF_ICON} Model</a>`
       : '';
     const githubBtn = repo
       ? `<a href="${esc(repo)}" target="_blank" rel="noopener" class="btn-github">${GH_ICON} GitHub</a>`

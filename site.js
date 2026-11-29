@@ -87,8 +87,17 @@
     const highlights = (p.highlights || []).map(h => `<span class="hl">${esc(h)}</span>`).join('');
     const clamp = opts.clamp !== false;
     const repo = isUrl(p.github) ? p.github : (isUrl(p.link) ? p.link : null);
-    const footerRight = repo
+    const demoBtn = isUrl(p.demo)
+      ? `<a href="${esc(p.demo)}" target="_blank" rel="noopener" class="btn-demo">▶ Live Demo</a>`
+      : '';
+    const modelBtn = isUrl(p.model)
+      ? `<a href="${esc(p.model)}" target="_blank" rel="noopener" class="btn-model">🤗 Model</a>`
+      : '';
+    const githubBtn = repo
       ? `<a href="${esc(repo)}" target="_blank" rel="noopener" class="btn-github">${GH_ICON} GitHub</a>`
+      : '';
+    const footerRight = (demoBtn || modelBtn || githubBtn)
+      ? `<div class="project-card-links">${demoBtn}${modelBtn}${githubBtn}</div>`
       : `<span class="badge-muted" title="Built as part of coursework at Trinity College Dublin">${esc(p.context || 'Coursework · TCD')}</span>`;
     card.innerHTML = `
       <div class="project-card-head">

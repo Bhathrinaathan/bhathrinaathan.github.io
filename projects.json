@@ -47,8 +47,9 @@
       "2.24M and 0.34M parameters, PyTorch"
     ],
     "image": null,
-    "link": "https://github.com/Bhathrinaathan/mathgpt-booleangpt",
-    "github": "https://github.com/Bhathrinaathan/mathgpt-booleangpt",
+    "link": "https://huggingface.co/bhathri/mathgpt",
+    "github": "#",
+    "model": "https://huggingface.co/bhathri/mathgpt",
     "date": "2026",
     "context": "Coursework · Trinity College Dublin"
   },

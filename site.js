@@ -152,7 +152,7 @@
   /** Skills, grouped. Edit here to update both the home page and about.html. */
   const SKILLS = [
     { label: 'Languages', items: ['Python', 'Java', 'JavaScript', 'SQL', 'C'] },
-    { label: 'AI & Machine Learning', items: ['PyTorch', 'Transformers', 'scikit-learn', 'spaCy', 'NumPy', 'NLP', 'LLMs', 'LLM Agents', 'Reinforcement Learning'] },
+    { label: 'AI & Machine Learning', items: ['PyTorch', 'Transformers', 'scikit-learn', 'spaCy', 'NumPy', 'NLP', 'LLMs', 'RAG', 'LLM Agents', 'Anthropic API', 'Reinforcement Learning'] },
     { label: 'Backend & Web', items: ['React', 'Node.js', 'Spring Boot', 'FastAPI', 'Express.js', 'REST APIs'] },
     { label: 'Data, Cloud & Tooling', items: ['PostgreSQL', 'MongoDB', 'Kafka', 'AWS', 'GCP', 'Azure', 'Git', 'Selenium', 'Postman'] },
     { label: 'Specialisations', items: ['Knowledge Graphs', 'SPARQL', 'Information Retrieval', 'Recommendation Systems', 'Multi-Agent Systems'] }

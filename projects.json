@@ -27,7 +27,6 @@
     "image": null,
     "link": "https://github.com/Bhathrinaathan/supply-chain-kg-rag",
     "github": "https://github.com/Bhathrinaathan/supply-chain-kg-rag",
-    "demo": "https://supply-chain-rag-demo.streamlit.app",
     "model": "https://huggingface.co/bhathri/raft-supply-chain-llama3",
     "date": "2026"
   },
